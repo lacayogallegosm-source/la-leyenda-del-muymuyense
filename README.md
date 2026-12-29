@@ -67,6 +67,8 @@ chmod +x menu.x86_64
 * **Open Quick Access:** Tab
 
 ## Mauricio (MovingMouse09)
+I worked mainly on procedural world generation, exploration, atmospheric effect and character movement.
+
 ### Features
 * Infinite world divided into chunks that load and unload based on the player's position to prevent low FPS.
 
@@ -102,7 +104,10 @@ Adds collisions to objects based on their names. Trees only collide with their t
 * **Movement**
 Controls the character: walk, run, crouch. Moves the 2D rigid body.
 
-* **Procedural Rain**
+* **scripts that haven't been implemented**
+
+* **Resistencia**
+The stamina system (Resistencia, BarraResistencia) acts as a limiter for the character. Running consumes stamina per second, and it recovers faster when the player stays still and much faster when crouched. When it reaches zero, the player enters an exhausted state, moves slower, and can't run until they regain 30% of their stamina.
 
 Generates raindrops and splashes with particle systems, darkens the sky, and plays the sound if a clip is assigned. The intensity can be adjusted.
 
@@ -165,6 +170,8 @@ The main scripts I developed were:
 
 ## Use of AI
 * **Jocksand:** I used AI to help me understand how to properly implement an inventory system. I also received significant assistance from AI for my projectile script, as I didn't know how to apply things like projectile drop. Additionally, I used it to look up various questions about Unity, since this is the first time in my life that I’ve used the engine.
+
+* **Mauricio:** I used AI tools to help with certain calculations related to the procedurally generated map and to answer my own questions about Unity, since I haven't used Unity for such a big project.
 
 
 * **William:** I utilized AI tools to assist with certain code-related calculations and to provide guidance during the testing process in Unity, as I had no prior experience using Unity or developing a game.
